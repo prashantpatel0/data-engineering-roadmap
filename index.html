@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="A personal, interactive data engineering study roadmap with checklists and progress saved on this device.">
+    <title>Data Engineering Roadmap · Prashant</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to roadmap</a>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Roadmap home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>FIELDNOTES<span class="brand-dot">.</span></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="save-status" id="save-status" role="status">Saved on this device</span>
+        <button class="button button-quiet" id="export-button" type="button">Export backup</button>
+        <button class="button button-quiet" id="import-button" type="button">Import backup</button>
+        <input id="import-file" type="file" accept="application/json,.json" hidden>
+        <a class="profile-link" href="https://github.com/prashantpatel0" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="intro">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR PERSONAL STUDY SPACE</div>
+        <div class="intro-grid">
+          <div>
+            <h1>Small steps.<br><em>Serious momentum.</em></h1>
+            <p class="intro-copy">A practical roadmap to deepen your data engineering skills, build proof of work, and prepare for your next opportunity. Pick up exactly where you left off.</p>
+            <div class="intro-meta">
+              <span><span class="meta-icon">◷</span> 12–18 month roadmap</span>
+              <span><span class="meta-icon">▦</span> Daily plan · 2 focused hours</span>
+              <label class="start-date-label" for="start-date">Started <input id="start-date" type="date" aria-label="Roadmap start date"></label>
+            </div>
+          </div>
+          <aside class="momentum-card" aria-label="Overall progress">
+            <div class="card-topline"><span>YOUR MOMENTUM</span><span class="live-dot" aria-hidden="true"></span></div>
+            <div class="momentum-number"><span id="overall-percent">0</span><small>%</small></div>
+            <div class="progress-track"><span id="overall-progress"></span></div>
+            <div class="momentum-foot"><span id="completed-count">0 of 0 items</span><span id="streak-label">Ready when you are</span></div>
+          </aside>
+        </div>
+      </section>
+
+      <div class="layout">
+        <aside class="sidebar">
+          <div class="side-label">YOUR ROADMAP</div>
+          <nav id="phase-nav" aria-label="Roadmap phases"></nav>
+          <div class="sidebar-note">
+            <span class="note-icon" aria-hidden="true">✳</span>
+            <p><strong>Keep the chain alive.</strong><br>A minimum day counts. Resume the next unfinished item whenever you return.</p>
+          </div>
+          <button class="reset-button" id="reset-button" type="button">Reset all progress</button>
+        </aside>
+
+        <section class="content">
+          <section class="today-panel" id="today-panel" aria-live="polite"></section>
+          <section class="daily-routine" id="routine-panel"></section>
+          <section class="playbook" id="playbook-panel"></section>
+          <section class="phase-section" id="phase-detail"></section>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>Made for steady progress, not perfect weeks.</span>
+      <span>Progress is saved in this site's browser storage. Export a backup to move it.</span>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
