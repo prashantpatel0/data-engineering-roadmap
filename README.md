@@ -2,23 +2,6 @@
 
 A lightweight personal study planner built with plain HTML, CSS, and JavaScript. It has no server, sign-in, build step, or external runtime dependency. Checklist progress, learning-log notes, and the chosen start date are saved in the current browser using `localStorage`.
 
-## Run locally
-
-Open `index.html` in a browser. For local development, you can also run:
-
-```sh
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
-
-## Deploy for free with GitHub Pages
-
-1. Create a **public** GitHub repository and add these files.
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **GitHub Actions**.
-4. Push to the `main` branch. The included workflow publishes the site.
-
 The workflow uses only GitHub's static Pages hosting. No secrets or third-party actions are required.
 
 ## Progress and backups
